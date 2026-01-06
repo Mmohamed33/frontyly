@@ -91,7 +91,7 @@ function Form({ category, item, onSubmit, onBack }) {
     });
 
     try {
-      const response = await axios.post('http://localhost:5000/submit', {
+      const response = await axios.post('https://testbackend-production-966c.up.railway.app/submit', {
         name: formData.name,
         email: formData.email,
         phone: formData.phone,

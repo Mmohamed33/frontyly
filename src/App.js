@@ -23,7 +23,7 @@ function App() {
   const fetchItems = async () => {
     try {
       setLoading(true);
-      const response = await axios.get('http://localhost:5000/items');
+      const response = await axios.get('https://testbackend-production-966c.up.railway.app/items');
       if (response.data.success) {
         setCategoriesData(response.data.data.categories);
       }
